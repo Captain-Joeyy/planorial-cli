@@ -1,0 +1,53 @@
+{
+  "name": "planorial-cli",
+  "version": "0.1.0",
+  "description": "CLI, SDK, and MCP server for Planorial",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://planorial.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Captain-Joeyy/planorial-cli"
+  },
+  "bugs": {
+    "url": "https://github.com/Captain-Joeyy/planorial-cli/issues"
+  },
+  "keywords": [
+    "ai floor plan generator",
+    "floor plan editor",
+    "floor plan creator",
+    "kitchen floor plan",
+    "office floor plan",
+    "developer api reference",
+    "floor-plan",
+    "ai-floor-plan-generator",
+    "floor-plan-api",
+    "openapi",
+    "planorial",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol"
+  ],
+  "bin": {
+    "planorial-cli": "./bin/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./mcp": "./src/mcp.js"
+  },
+  "files": [
+    "bin/cli.js",
+    "src/index.js",
+    "src/mcp.js",
+    "test/cli.test.js"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
